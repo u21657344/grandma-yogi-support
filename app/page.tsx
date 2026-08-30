@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Privacy, Terms & Support",
   description:
-    "Official privacy policy, subscription terms, support, and AI transparency information for Grandma Yogi.",
+    "Official privacy policy, subscription terms, support, and wellness information for Move with Grandma Yogi.",
 };
 
 export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Grandma Yogi home">
+        <a className="brand" href="#top" aria-label="Move with Grandma Yogi home">
           <span className="brand-mark" aria-hidden="true">GY</span>
-          <span>Grandma Yogi</span>
+          <span>Move with Grandma Yogi</span>
         </a>
         <nav aria-label="Main navigation">
           <a href="#privacy">Privacy</a>
@@ -27,22 +28,27 @@ export default function Home() {
           <p className="eyebrow">Gentle wellness for women 55+</p>
           <h1>A caring guide.<br />A clear next step.</h1>
           <p className="hero-text">
-            Grandma Yogi brings personalized, low-pressure movement and everyday
-            wellness routines to your iPhone—always at your pace.
+            Move with Grandma Yogi brings personalized, low-pressure movement
+            and everyday wellness routines to your iPhone—always at your pace.
           </p>
           <div className="hero-actions">
             <a className="button" href="#support">Get app support</a>
             <span className="availability">iPhone app · App Store launch in progress</span>
           </div>
           <p className="disclosure">
-            Grandma Yogi is an AI-created wellness character, not a real person
-            or healthcare professional.
+            Grandma Yogi is your digital wellness guide and companion, not a
+            healthcare professional.
           </p>
         </div>
         <div className="portrait-card">
-          <img
+          <Image
             src="/grandma-yogi-welcome.png"
-            alt="Grandma Yogi, an AI-created older wellness character, moving joyfully at home"
+            alt="Grandma Yogi moving joyfully at home"
+            width={1144}
+            height={2048}
+            sizes="(max-width: 840px) 100vw, 46vw"
+            preload
+            unoptimized
           />
           <div className="portrait-caption">
             <strong>Small steps count.</strong>
@@ -70,13 +76,13 @@ export default function Home() {
       </section>
 
       <section className="content-section" id="privacy">
-        <div className="section-label">Privacy Policy · Effective July 29, 2026</div>
+        <div className="section-label">Privacy Policy · Effective August 30, 2026</div>
         <h2>Your wellness choices stay on your device.</h2>
         <div className="content-grid">
           <div className="lead-card">
             <p>
-              Grandma Yogi does not require an account and does not transmit
-              your quiz answers or wellness choices to a Grandma Yogi server.
+              Move with Grandma Yogi does not require an account and does not
+              transmit your quiz answers or wellness choices to our servers.
             </p>
           </div>
           <div className="prose">
@@ -90,9 +96,9 @@ export default function Home() {
 
             <h3>Purchases</h3>
             <p>
-              Apple processes subscriptions through StoreKit. Grandma Yogi does
-              not receive or store your payment-card details. Apple may provide
-              subscription status so the app can unlock paid features.
+              Apple processes subscriptions through StoreKit. We do not receive
+              or store your payment-card details. Apple may provide subscription
+              status so the app can unlock paid features.
             </p>
 
             <h3>Notifications</h3>
@@ -115,8 +121,9 @@ export default function Home() {
             <p>
               Local app data remains until you choose “Start over,” delete the
               app, or erase the device. You can remove notification permission
-              in iPhone Settings. Because there is no Grandma Yogi account or
-              server-side profile, there is no remote profile to delete.
+              in iPhone Settings. Because there is no Move with Grandma Yogi
+              account or server-side profile, there is no remote profile to
+              delete.
             </p>
 
             <h3>Contact</h3>
@@ -131,7 +138,7 @@ export default function Home() {
       </section>
 
       <section className="content-section warm" id="terms">
-        <div className="section-label">Subscription Terms · Effective July 29, 2026</div>
+        <div className="section-label">Subscription Terms · Effective August 30, 2026</div>
         <h2>Simple pricing. No hidden renewal language.</h2>
         <div className="terms-grid">
           <article>
@@ -163,13 +170,13 @@ export default function Home() {
           <h3>Cancel or manage</h3>
           <p>
             On iPhone, open Settings, tap your name, then tap Subscriptions and
-            choose Grandma Yogi. Deleting the app does not cancel a
+            choose Move with Grandma Yogi. Deleting the app does not cancel a
             subscription.
           </p>
           <h3>License and wellness terms</h3>
           <p>
-            Grandma Yogi provides general wellness education, not medical
-            advice, diagnosis, or treatment. Stop for pain, dizziness,
+            Move with Grandma Yogi provides general wellness education, not
+            medical advice, diagnosis, or treatment. Stop for pain, dizziness,
             shortness of breath, or unusual discomfort. Use is also subject to{" "}
             <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">
               Apple&apos;s Standard Licensed Application End User License Agreement
@@ -190,29 +197,29 @@ export default function Home() {
               do not email medical or payment-card information.
             </p>
             <a className="button" href="mailto:grandmayogi77@yahoo.com">
-              Email Grandma Yogi support
+              Email Move with Grandma Yogi support
             </a>
           </div>
           <div className="faq">
             <details>
               <summary>How do I restore a purchase?</summary>
               <p>
-                Open Grandma Yogi, go to the subscription screen, and tap
-                Restore. Use the same Apple Account that made the purchase.
+                Open Move with Grandma Yogi, go to the subscription screen, and
+                tap Restore. Use the same Apple Account that made the purchase.
               </p>
             </details>
             <details>
               <summary>How do I cancel?</summary>
               <p>
                 Open iPhone Settings, tap your name, choose Subscriptions, then
-                Grandma Yogi. Apple controls billing and cancellation.
+                Move with Grandma Yogi. Apple controls billing and cancellation.
               </p>
             </details>
             <details>
               <summary>How do I change the daily reminder?</summary>
               <p>
-                In Grandma Yogi, open the menu and choose Daily reminder. You
-                can change the time or turn the reminder off.
+                In Move with Grandma Yogi, open the menu and choose Daily
+                reminder. You can change the time or turn the reminder off.
               </p>
             </details>
             <details>
@@ -229,16 +236,21 @@ export default function Home() {
 
       <section className="content-section about" id="about">
         <div>
-          <div className="section-label">AI Transparency</div>
-          <h2>A warm character, honestly presented.</h2>
+          <div className="section-label">About your guide</div>
+          <h2>A caring guide for everyday movement.</h2>
         </div>
         <div className="prose">
           <p>
-            Grandma Yogi is an AI-created wellness character designed to make
-            gentle movement feel clear and encouraging for women over 55. She is
-            not a real 77-year-old person, clinician, dietitian, physical
-            therapist, or yoga instructor. Her image, voice, and persona may be
-            created with generative AI.
+            Grandma Yogi is a warm, encouraging digital wellness guide created
+            especially for women 55 and over. Her purpose is simple: help gentle
+            movement and everyday wellness feel clear, welcoming, and easier to
+            return to.
+          </p>
+          <p>
+            She is a digital character and wellness companion, not a healthcare
+            professional. The app provides general educational guidance and
+            cannot take your personal medical history into account or replace
+            advice from a qualified healthcare professional.
           </p>
         </div>
       </section>
@@ -246,10 +258,10 @@ export default function Home() {
       <footer>
         <div className="brand">
           <span className="brand-mark" aria-hidden="true">GY</span>
-          <span>Grandma Yogi</span>
+          <span>Move with Grandma Yogi</span>
         </div>
         <p>General wellness guidance, not medical advice.</p>
-        <p>© 2026 Grandma Yogi</p>
+        <p>© 2026 Move with Grandma Yogi</p>
       </footer>
     </main>
   );

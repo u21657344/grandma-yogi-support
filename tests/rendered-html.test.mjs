@@ -29,7 +29,10 @@ test("server-renders the complete legal and support page", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Privacy, Terms &amp; Support · Grandma Yogi<\/title>/i);
+  assert.match(
+    html,
+    /<title>Privacy, Terms &amp; Support · Move with Grandma Yogi<\/title>/i,
+  );
   assert.match(html, /id="privacy"/);
   assert.match(html, /id="terms"/);
   assert.match(html, /id="support"/);
@@ -37,7 +40,8 @@ test("server-renders the complete legal and support page", async () => {
   assert.match(html, /\$59\.99 per year/);
   assert.match(html, /3-day free trial/);
   assert.match(html, /grandmayogi77@yahoo\.com/);
-  assert.match(html, /AI-created wellness character/);
+  assert.match(html, /digital wellness guide/);
+  assert.doesNotMatch(html, /AI-created|generative AI|not a real person/i);
   assert.match(html, /not medical advice/i);
   assert.doesNotMatch(html, /codex-preview|loading skeleton|placeholder/i);
 });
@@ -50,6 +54,7 @@ test("GitHub Pages export is self-contained and launch-ready", async () => {
     readFile(staticCssUrl, "utf8"),
     access(new URL("../docs/icon.png", import.meta.url)),
     access(new URL("../docs/grandma-yogi-welcome.png", import.meta.url)),
+    access(new URL("../docs/og.png", import.meta.url)),
   ]);
 
   assert.match(
@@ -58,12 +63,15 @@ test("GitHub Pages export is self-contained and launch-ready", async () => {
   );
   assert.match(html, /href="\.\/styles\.css"/);
   assert.match(html, /src="\.\/grandma-yogi-welcome\.png"/);
+  assert.match(html, /property="og:image"[^>]+og\.png/);
   assert.match(html, /id="privacy"/);
   assert.match(html, /id="terms"/);
   assert.match(html, /id="support"/);
   assert.match(html, /\$9\.99 per week/);
   assert.match(html, /\$59\.99 per year/);
   assert.match(html, /grandmayogi77@yahoo\.com/);
+  assert.match(html, /Move with Grandma Yogi/);
+  assert.doesNotMatch(html, /AI-created|generative AI|not a real person/i);
   assert.match(html, /Apple’s Standard Licensed Application End User License Agreement/);
   assert.match(css, /@media \(max-width: 620px\)/);
   assert.match(css, /prefers-reduced-motion/);
