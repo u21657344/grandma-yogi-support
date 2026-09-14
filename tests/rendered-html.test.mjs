@@ -38,8 +38,11 @@ test("server-renders the complete legal and support page", async () => {
   assert.match(html, /id="support"/);
   assert.match(html, /\$9\.99 per week/);
   assert.match(html, /\$59\.99 per year/);
-  assert.match(html, /3-day free trial/);
+  assert.match(html, /charged to your Apple Account when you subscribe/);
+  assert.match(html, /subscription is required to open the full daily plan/);
+  assert.doesNotMatch(html, /free trial|3-day trial/i);
   assert.match(html, /grandmayogi77@yahoo\.com/);
+  assert.match(html, /Mandla Mwangu/);
   assert.match(html, /digital wellness guide/);
   assert.doesNotMatch(html, /AI-created|generative AI|not a real person/i);
   assert.match(html, /not medical advice/i);
@@ -69,7 +72,10 @@ test("GitHub Pages export is self-contained and launch-ready", async () => {
   assert.match(html, /id="support"/);
   assert.match(html, /\$9\.99 per week/);
   assert.match(html, /\$59\.99 per year/);
+  assert.match(html, /charged to your Apple Account when you subscribe/);
+  assert.doesNotMatch(html, /free trial|3-day trial/i);
   assert.match(html, /grandmayogi77@yahoo\.com/);
+  assert.match(html, /Mandla Mwangu/);
   assert.match(html, /Move with Grandma Yogi/);
   assert.doesNotMatch(html, /AI-created|generative AI|not a real person/i);
   assert.match(html, /Apple’s Standard Licensed Application End User License Agreement/);

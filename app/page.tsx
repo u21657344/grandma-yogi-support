@@ -66,7 +66,7 @@ export default function Home() {
         <a href="#terms">
           <span>02</span>
           <strong>Subscription terms</strong>
-          <small>Clear trial and renewal details</small>
+          <small>Clear billing and renewal details</small>
         </a>
         <a href="#support">
           <span>03</span>
@@ -138,15 +138,15 @@ export default function Home() {
       </section>
 
       <section className="content-section warm" id="terms">
-        <div className="section-label">Subscription Terms · Effective August 30, 2026</div>
+        <div className="section-label">Subscription Terms · Effective September 14, 2026</div>
         <h2>Simple pricing. No hidden renewal language.</h2>
         <div className="terms-grid">
           <article>
             <span className="plan-tag">Weekly</span>
             <h3>$9.99 per week</h3>
             <p>
-              Eligible Apple Accounts receive a 3-day free trial. If you are not
-              eligible, Apple shows the amount due before you confirm.
+              Payment is charged to your Apple Account when you subscribe. The
+              subscription renews weekly unless canceled.
             </p>
           </article>
           <article className="best-value">
@@ -159,13 +159,17 @@ export default function Home() {
           </article>
         </div>
         <div className="prose wide">
+          <h3>Access</h3>
+          <p>
+            After the personalized-plan preview, an active weekly or annual
+            subscription is required to open the full daily plan and routines.
+          </p>
           <h3>Billing and renewal</h3>
           <p>
-            Payment is charged to your Apple Account when a purchase begins or
-            when an eligible free trial ends. Subscriptions renew automatically
-            unless canceled at least 24 hours before the current trial or
-            billing period ends. Prices may vary by storefront and are always
-            confirmed by Apple before purchase.
+            Payment is charged to your Apple Account when you confirm a purchase.
+            Subscriptions renew automatically unless canceled at least 24 hours
+            before the current billing period ends. Prices may vary by storefront
+            and are always confirmed by Apple before purchase.
           </p>
           <h3>Cancel or manage</h3>
           <p>
@@ -261,7 +265,7 @@ export default function Home() {
           <span>Move with Grandma Yogi</span>
         </div>
         <p>General wellness guidance, not medical advice.</p>
-        <p>© 2026 Move with Grandma Yogi</p>
+        <p>© 2026 Mandla Mwangu · Move with Grandma Yogi</p>
       </footer>
     </main>
   );
