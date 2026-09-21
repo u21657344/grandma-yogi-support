@@ -71,12 +71,12 @@ export default function Home() {
         <a href="#support">
           <span>03</span>
           <strong>Support</strong>
-          <small>Purchases, reminders, and help</small>
+          <small>Purchases and app help</small>
         </a>
       </section>
 
       <section className="content-section" id="privacy">
-        <div className="section-label">Privacy Policy · Effective August 30, 2026</div>
+        <div className="section-label">Privacy Policy · Effective September 20, 2026</div>
         <h2>Your wellness choices stay on your device.</h2>
         <div className="content-grid">
           <div className="lead-card">
@@ -89,7 +89,7 @@ export default function Home() {
             <h3>Information stored locally</h3>
             <p>
               The app stores your quiz choices, personalized plan, activity
-              progress, streak, onboarding status, and reminder preference in
+              progress, streak, and onboarding status in
               local storage on your device. This information is used only to
               personalize the app and remember your progress.
             </p>
@@ -103,9 +103,9 @@ export default function Home() {
 
             <h3>Notifications</h3>
             <p>
-              If you opt in, iOS stores and delivers one daily reminder at the
-              time you choose. You can change or disable it in the app or in
-              iPhone Settings.
+              The app does not send notifications or ask for notification
+              permission. When opened, this version clears reminders scheduled
+              by earlier versions and removes their saved reminder settings.
             </p>
 
             <h3>Analytics and tracking</h3>
@@ -120,8 +120,7 @@ export default function Home() {
             <h3>Retention and deletion</h3>
             <p>
               Local app data remains until you choose “Start over,” delete the
-              app, or erase the device. You can remove notification permission
-              in iPhone Settings. Because there is no Move with Grandma Yogi
+              app, or erase the device. Because there is no Move with Grandma Yogi
               account or server-side profile, there is no remote profile to
               delete.
             </p>
@@ -220,10 +219,11 @@ export default function Home() {
               </p>
             </details>
             <details>
-              <summary>How do I change the daily reminder?</summary>
+              <summary>Does the app send notifications?</summary>
               <p>
-                In Move with Grandma Yogi, open the menu and choose Daily
-                reminder. You can change the time or turn the reminder off.
+                No. The app does not send notifications or ask for notification
+                permission. Open the updated app to clear reminders scheduled
+                by an earlier version.
               </p>
             </details>
             <details>

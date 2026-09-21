@@ -46,6 +46,8 @@ test("server-renders the complete legal and support page", async () => {
   assert.match(html, /digital wellness guide/);
   assert.doesNotMatch(html, /AI-created|generative AI|not a real person/i);
   assert.match(html, /not medical advice/i);
+  assert.match(html, /does not send notifications or ask for notification/i);
+  assert.doesNotMatch(html, /How do I change the daily reminder|Purchases, reminders|onboarding status, and reminder preference/i);
   assert.doesNotMatch(html, /codex-preview|loading skeleton|placeholder/i);
 });
 
@@ -79,6 +81,8 @@ test("GitHub Pages export is self-contained and launch-ready", async () => {
   assert.match(html, /Move with Grandma Yogi/);
   assert.doesNotMatch(html, /AI-created|generative AI|not a real person/i);
   assert.match(html, /Apple’s Standard Licensed Application End User License Agreement/);
+  assert.match(html, /does not send notifications or ask for notification/i);
+  assert.doesNotMatch(html, /How do I change the daily reminder|Purchases, reminders|onboarding status, and reminder preference/i);
   assert.match(css, /@media \(max-width: 620px\)/);
   assert.match(css, /prefers-reduced-motion/);
   assert.doesNotMatch(css, /@import\s+"tailwindcss"/);
